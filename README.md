@@ -1,2 +1,24 @@
-# IQ-Battle---Python-Quiz-Game-Tkinter-GUI-
-A GUI-based interactive quiz game built using Python and Tkinter. It allows users to enter their name, choose difficulty levels (Easy, Medium, Hard), and answer multiple-choice questions. The score is calculated and displayed at the end along with performance feedback.
+# IQ Battle - Python Quiz Game 🧠🎮
+
+**IQ Battle** is a GUI-based quiz application built with **Python** using the **Tkinter** library.  
+The game allows users to enter their name, select a difficulty level, and attempt a timed multiple-choice quiz.  
+At the end of the quiz, the player receives feedback based on their performance.
+
+---
+
+## ✨ Features
+
+- 🎯 User-friendly Graphical Interface (Tkinter)
+- 👤 Username input and personalized quiz experience
+- 🏆 Three difficulty levels:
+  - Easy
+  - Medium
+  - Hard
+- 🔄 Randomized questions each time
+- ✅ Immediate feedback after each answer
+- 📊 Final score and performance summary
+
+---
+
+## 📂 Project Structure
+
